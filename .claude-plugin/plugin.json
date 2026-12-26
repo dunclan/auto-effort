@@ -1,0 +1,32 @@
+{
+  "name": "auto-effort",
+  "version": "1.0.0",
+  "description": "Sets Claude's effort for each request, on the same model: a small local model says whether it is light, common or hard. In doubt, nothing changes.",
+  "author": {
+    "name": "dunclan"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "server": {
+      "type": "string",
+      "title": "Server address",
+      "description": "An OpenAI-compatible server, such as http://localhost:8080. Your requests are sent there to be judged. Empty: the mod does nothing."
+    },
+    "model": {
+      "type": "string",
+      "title": "Model name",
+      "description": "The name the server lists for the model that judges."
+    },
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Language of the line shown in the conversation.",
+      "options": [
+        "en",
+        "pt"
+      ],
+      "default": "en"
+    }
+  }
+}

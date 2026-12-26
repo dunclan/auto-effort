@@ -1,0 +1,13 @@
+{
+  "name": "dunclan",
+  "owner": {
+    "name": "dunclan"
+  },
+  "plugins": [
+    {
+      "name": "auto-effort",
+      "source": "./",
+      "description": "Sets Claude's effort for each request, on the same model."
+    }
+  ]
+}
